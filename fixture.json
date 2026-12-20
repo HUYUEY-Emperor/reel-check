@@ -1,0 +1,13 @@
+{
+  "feeders": [
+    { "id": "F1", "part": "P", "lanes": ["A", "B"], "need": 6 },
+    { "id": "F2", "part": "P", "lanes": ["A"], "need": 6 },
+    { "id": "F3", "part": "P", "lanes": ["B", "C"], "need": 7 }
+  ],
+  "strips": [
+    { "id": "S1", "part": "P", "lane": "A", "pockets": 9 },
+    { "id": "S2", "part": "P", "lane": "B", "pockets": 9 },
+    { "id": "S3", "part": "P", "lane": "C", "pockets": 10 },
+    { "id": "S4", "part": "P", "lane": "C", "pockets": 14 }
+  ]
+}
